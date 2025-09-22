@@ -1,0 +1,43 @@
+/* Псевдоклассы */
+
+div:hover{
+  background-color: red;
+}
+
+div:active{
+  background-color: blue;
+}
+
+a:focus{
+  background-color: aqua;
+}
+
+a:visitide{
+  color: brown;
+}
+
+/* структурные псевдоклассы */
+
+section p:nth-child(2n){
+  color: blue;
+}
+
+button{
+  background-color: black;
+  color: white;
+}
+
+button:hover{
+  background-color: rgb(71, 71, 71);
+  color: white;
+}
+
+button:active{
+  background-color: blue;
+  color: aqua;
+}
+
+button:focus{
+  background-color: chartreuse;
+  color: hotpink;
+}
